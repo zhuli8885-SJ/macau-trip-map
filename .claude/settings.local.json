@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(py --version)",
+      "PowerShell(python -m http.server 8000)",
+      "PowerShell(Test-NetConnection -ComputerName 127.0.0.1 -Port 8000)",
+      "PowerShell(gh --version 2>&1)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(node --version 2>&1)",
+      "PowerShell(npm --version 2>&1)",
+      "PowerShell(netlify --version 2>&1)",
+      "PowerShell(vercel --version 2>&1)",
+      "PowerShell(wrangler --version 2>&1)",
+      "PowerShell(git init)",
+      "PowerShell(git branch -M main)",
+      "PowerShell(Copy-Item \"���Ŵ򿨵�ͼ.html\" \"index.html\" -Force)",
+      "PowerShell(git add -A)",
+      "PowerShell(git -c user.email=\"local@example.com\" -c user.name=\"local\" commit -m \"add macau trip map\")"
+    ]
+  }
+}
